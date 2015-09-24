@@ -1,11 +1,11 @@
-# `.maz` file format
+# Format
 
-1. Each `.maz` file consists of MAZE_WIDTH * MAZE_HEIGHT newline-separated lines
+1. Each `.maz` file consists of `MAZE_WIDTH` by `MAZE_HEIGHT` newline-separated lines
 2. Each line consists of 6 whitespace (preferably single-space) separated tokens
-3. The first 2 tokens represent the x and y position of the tile, respectively
-4. The last 4 tokens represent the existence of north, east, south, and west walls, respectively
-    * A "1" indicates the presence of wall, while a "0" indicates the absence of a wall
-5. The lines should be sorted in order of their x position, and then subsorted in order of their y position
+3. The first 2 tokens represent the `x` and `y` position of the tile, respectively
+4. The last 4 tokens represent the existence of `north`, `east`, `south`, and `west` walls, respectively
+    1. `1` indicates the presence of wall and `0` indicates the absence of a wall
+5. The lines should be sorted in order of their `x` position, and then subsorted in order of their `y` position
 
 # Notes
 
