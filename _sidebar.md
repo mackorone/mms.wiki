@@ -1,17 +1,17 @@
 # Introduction
 
-* [Parameters](parameters.md)
-* [Parameters](parameters.md)
+* [Parameters](Parameters.md)
+* [Parameters](Parameters.md)
 
 ## Installation
 
-* [Parameters](parameters.md)
-* [Parameters](parameters.md)
+* [Parameters](Parameters.md)
+* [Parameters](Parameters.md)
 
 ### Getting Started
 
-* [Parameters](parameters.md)
-* [Parameters](parameters.md)
+* [Parameters](Parameters.md)
+* [Parameters](Parameters.md)
 * Assumptions
 
 #### The Mouse
