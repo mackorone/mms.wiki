@@ -1,6 +1,6 @@
 ![](https://github.com/mackorone/mms/blob/master/logo/mms.png)
 
-mms is a Micromouse simulator.
+The wiki isn't complete yet! Come back later, please :).
 
 # Markdown
 
