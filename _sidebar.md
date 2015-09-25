@@ -1,6 +1,6 @@
 # Introduction
 
-* [Parameters](Parameters.md)
+* [Parameters](Parameters)
 * [Parameters](Parameters.md)
 
 ## Installation
