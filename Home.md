@@ -3,7 +3,7 @@
 ![mms2](images/logo.png)
 ![mms3](./images/logo.png)
 ![mms4](/images/logo.png)
-![mms5](/logo.png)
+![mms6](https://raw.githubusercontent.com/wiki/mackorone/mms/logo.png)
 
 [Params](/Parameters.md)
 [Params2](/Parameters)
