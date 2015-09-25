@@ -2,6 +2,13 @@
 ![mms1](./logo.png)
 ![mms2](images/logo.png)
 ![mms3](./images/logo.png)
+![mms4](/images/logo.png)
+![mms5](/logo.png)
+
+[Params](/Parameters.md)
+[Params2](/Parameters)
+[Params3](Parameters.md)
+[Params4](Parameters)
 
 ...to the mms wiki - you're one-stop shop for all documentation related to
 mms. Simply browse the pages listed in the sidebar on the right to find the
