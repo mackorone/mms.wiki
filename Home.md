@@ -1,6 +1,4 @@
 ![](https://github.com/mackorone/mms/blob/master/logo/mms.png)
-![](https://github.com/mackorone/mms/blob/master/logo/mms.gif)
-
 
 mms is a Micromouse simulator.
 
