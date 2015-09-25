@@ -1,4 +1,4 @@
-![](logo.png)
+![mms](logo.png)
 
 ...to the mms wiki - you're one-stop shop for all documentation related to
 mms. Simply browse the pages listed in the sidebar on the right to find the
