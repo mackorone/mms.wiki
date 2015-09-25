@@ -1,10 +1,6 @@
-![mms logo](https://raw.githubusercontent.com/wiki/mackorone/mms/logo.png)
+![](https://raw.githubusercontent.com/wiki/mackorone/mms/logo.png)
 
-[Params4](Parameters)
-
-...to the mms wiki - you're one-stop shop for all documentation related to
-mms. Simply browse the pages listed in the sidebar on the right to find the
-information you're looking for.
+mms is a Micromouse simulator.
 
 # Markdown
 

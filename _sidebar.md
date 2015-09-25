@@ -1,34 +1,19 @@
-# Introduction
+### Information
+
+* [](Authors)
+* [Authors](Authors)
+* [License](License)
+
+### Introduction
 
 * [Parameters](Parameters)
-* [Parameters](Parameters.md)
 
-## Installation
-
-* [Parameters](Parameters.md)
-* [Parameters](Parameters.md)
+### Installation
 
 ### Getting Started
 
-* [Parameters](Parameters.md)
-* [Parameters](Parameters.md)
-* Assumptions
-
-#### The Mouse
+### The Mouse
 
 * mouse files
 
 # The Maze
-
-* [Continuous](mouse/Continuous.md)
-
-Implementation
-
-* [Continuous](mouse/Continuous.md)
-* [Continuous](mouse/Continuous)
-* [Continuous](Continuous)
-
-# Test
-
-* one
-* two
