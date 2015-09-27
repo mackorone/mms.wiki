@@ -1,5 +1,3 @@
-# TODO - Formatting on this page
-
 ## Windows Installation, Building, and Running Instructions
 
 #### Download freeglut and GLEW
@@ -16,7 +14,9 @@ Once freeglut and GLEW are downloaded as per the above instruction you will want
 a project in Visual Studio. To do this automatically:
 
 1.  Open VS and select: File -> New -> Project From Existing Code
+
 2.  Select Visual C++ from the dropdown and hit Next
+
 3.  Enter the following options on the subsequent screen
     * Project file location - The path to INSIDE the /src folder
         (ex. D:\Users\Tomasz\Documents\GitHub\mms\src)
@@ -31,9 +31,8 @@ a project in Visual Studio. To do this automatically:
    
     Hit Next
 
-4.  Make sure 'Use Visual Studio' is checked
-    and under 'Project Type' it says 'Console Application Project'.
-    Nothing else should be checked
+4.  Make sure 'Use Visual Studio' is checked and under 'Project Type' it says
+'Console Application Project'.  Nothing else should be checked
 
 5.  Hit Finish and Visual Studio will assemble the project for you
 
@@ -102,16 +101,12 @@ a project in Visual Studio. To do this automatically:
 
 16. To run the program select Debug -> Start Without Debugging
 
-
-
-Building the Project on Windows
-===============================
+#### Building the Project on Windows
     
-- To build the project select Build -> Build Solution or just run it and you will
+* To build the project select Build -> Build Solution or just run it and you will
   be prompted if you want to build the changed project
 
-- To run the program select Debug -> Run Without Debugging. Hit Yes if you want to
+* To run the program select Debug -> Run Without Debugging. Hit Yes if you want to
   rebuild
 
-If you need to clean for some reason you can go to Build -> Clean Solution
-
+* If you need to clean for some reason you can go to Build -> Clean Solution
