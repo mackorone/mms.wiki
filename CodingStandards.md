@@ -218,8 +218,6 @@ its own line before any other includes, as in:
 
 #### Gotchas
 
-```c++
-Don't use sim::P() or sim::S() to initialize any static variables. The
+Don't use `sim::P()` or `sim::S()` to initialize any static variables. The
 initialization order of static variables is undefined and thus can mess with
 the delicate instantiation of the Param and State objects.
-```
