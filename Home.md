@@ -1,4 +1,4 @@
-<!--![](https://github.com/mackorone/mms/blob/master/logo/mms.png)-->
+![](https://github.com/mackorone/mms/wiki/logo/mms.png)
 
 The wiki isn't complete yet! Come back later, please :).
 
