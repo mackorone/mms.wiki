@@ -1,3 +1,8 @@
+This is an incomplete list of some coding standards that I tried to follow when
+I was coding the simulator. This wiki page can probably be refactored so that
+the descriptions of the rules aren't also within the code markup. #upforgrabs.
+
+```c++
 Line Length
 -----------
 
@@ -205,3 +210,4 @@ Gotchas
 // Don't use sim::P() or sim::S() to initialize any static variables. The
 // initialization order of static variables is undefined and thus can mess with
 // the delicate instantiation of the Param and State objects.
+```

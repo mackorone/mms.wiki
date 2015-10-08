@@ -1,4 +1,6 @@
-# Assumptions
+Here is a list of implicit assumptions that the simulator makes. I thought it'd
+be a good idea to keep a list of them, though I don't imagine this to be
+terribly useful to anyone.
 
 * Differential drive
     * Two wheeled

@@ -20,5 +20,5 @@ mismatch, feel free to update (or request updates to) this page.
 | x     | Toggle tile te(x)t visibility              | None                       |
 | d     | Toggle tile (d)istance visibility          | Tile text must be visible  |
 | w     | Toggle (w)ireframe mode                    | None                       |
-| q     | (Q)uit                                     | None                       |
+| q     | (Q)uit the simulation                      | None                       |
 | [0-9] | Sets the `wasPressed` flag for that number | None                       |
