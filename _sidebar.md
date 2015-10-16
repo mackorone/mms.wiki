@@ -1,3 +1,3 @@
 ### Getting Started
 
-[ExampleMouseAlgorithm
+ExampleMouseAlgorithm

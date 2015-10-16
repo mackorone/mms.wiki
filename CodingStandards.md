@@ -215,6 +215,35 @@ its own line before any other includes, as in:
 #include "ZooFoo.h"
 ```
 
+#### Logging
+
+Always directly follow an `error` log with a call to `quit`. Likewise, always
+make sure to log an error before calling `quit`.
+
+```c++
+L()->error("You messed up!");
+SimUtilities::quit();
+```
+
+When continuing a string onto the next line, use the following format:
+
+```c+++
+L()->warn(
+    "This is a really long log statement, and I think that I'm going"
+    " to put an interger here: %v. And here: %v. And maybe also here:"
+    " %v. OK just one more: %v. I'll keep going, going, going since"
+    " this is such a long log statement",
+    1234,
+    mazeHeight() + mazeWidth(),
+    someReallyLongFunctionName(),
+    3+4+5+6+7+8);
+```
+
+If you have a lot of values to substitute in, consider putting each on their
+own line. Note that the string continuation begins with a space. Also note that
+the closing parenthesis appears on the same line as the last argument.
+
+Note that we 
 
 #### Gotchas
 
