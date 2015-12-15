@@ -11,14 +11,14 @@ mismatch, feel free to update (or request updates to) this page.
 | f     | (F)aster                                   | `DISCRETE` mode only       |
 | s     | (S)lower                                   | `DISCRETE` mode only       |
 | l     | Change the (l)ayout                        | None                       |
-| r     | Toggle zoomed map (r)otation               | Zoomed map must be visible |
-| i     | Zoom (i)n                                  | Zoomed map must be visible |
-| o     | Zoom (o)ut                                 | Zoomed map must be visible |
+| r     | Toggle zoomed map (r)otation               | None                       |
+| i     | Zoom (i)n                                  | None                       |
+| o     | Zoom (o)ut                                 | None                       |
 | t     | Toggle wall (t)ruth                        | None                       |
 | c     | Toggle tile (c)olor visibility             | None                       |
 | g     | Toggle tile fo(g) visibility               | None                       |
 | x     | Toggle tile te(x)t visibility              | None                       |
-| d     | Toggle tile (d)istance visibility          | Tile text must be visible  |
+| d     | Toggle tile (d)istance visibility          | None                       |
 | w     | Toggle (w)ireframe mode                    | None                       |
 | q     | (Q)uit the simulation                      | None                       |
 | [0-9] | Sets the `wasPressed` flag for that number | None                       |
