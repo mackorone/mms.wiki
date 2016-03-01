@@ -1,18 +1,39 @@
 ### Getting Started
 
+- [Home](Home)
 - [Introduction](Introduction)
 - [Ubuntu Installation](Ubuntu Installation)
 - [Windows Installation](Windows Installation)
-
-### Features
-
-- [Tile Fog](Tile Fog)
-
-### Examples
-
-- [ExampleMouseAlgorithm](https://github.com/mackorone/mms/tree/master/src/mouse/rightWallFollow)
-- [ExampleMaze](https://github.com/mackorone/mms/tree/master/src/maze/randomize)
-
-### Misc
-
+- [Parameters](Parameters)
 - [Keys](Keys)
+
+### The Mouse
+
+- [Mouse Algorithm Setup](Mouse Algorithm Setup)
+- [DISCETE vs CONTINUOUS](DISCETE vs CONTINUOUS)
+- [The Complete Mouse API](The Complete Mouse API)
+- [Mouse Algorithm Options](Mouse Algorithm Options)
+- [DISCRETE Mode](DISCRETE Mode)
+- [CONTINUOUS Mode](CONTINUOUS Mode)
+- [Logging](Logging)
+- [Tile Walls](Tile Walls)
+- [Tile Distance](Tile Distance)
+- [Tile Color](Tile Color)
+- [Tile Text](Tile Text)
+- [Tile Fog](Tile Fog)
+- [Input Buttons](Input Buttons)
+- [Miscellaneous](Miscellaneous)
+- [Simple DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/leftWallFollow)
+- [Complex DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/rightWallFollow)
+
+### The Maze
+
+- [The `.maz`Format](The .maz format)
+- [The Complete Maze API](The Complete Maze API)
+- [Example Maze Algorithm](https://github.com/mackorone/mms/tree/master/src/maze/randomize)
+
+### Tips, Tricks, and Conventions
+
+- [Mouse Algorithm Tips](Mouse Algorithm Tips)
+- [Coding Standards](Coding Standards)
+- [Assumptions](Assumptions)

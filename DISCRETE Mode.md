@@ -1,9 +1,8 @@
-Available Mouse Commands
-========================
+### Available Mouse Commands
 
 For users writing their own algorithms, they should call any one of the
 following functions in their code to receive input and generate output (Note
-that the commands below assume that the user has a pointer to a MouseInterface
+that the commands below assume that the user has a pointer to a `MouseInterface`
 object, and the the variable name for the pointer is "m_mouse"):
 
     1) m_mouse->wallFront()
