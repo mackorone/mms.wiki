@@ -2,6 +2,10 @@
 
 [Introduction](Introduction)
 
+### Features
+
+[Tile Fog](Fog)
+
 ### Examples
 
 [ExampleMouseAlgorithm](https://github.com/mackorone/mms/tree/master/src/mouse/rightWallFollow)
