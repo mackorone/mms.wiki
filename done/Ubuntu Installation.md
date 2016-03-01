@@ -1,8 +1,6 @@
 ### Why Ubuntu
 
-*mms* was developed on Ubuntu, and is the project's best supported platform. If
-you have a Linux machine available, I highly recommend using it when working
-with *mms*.
+*mms* was developed on Ubuntu, and is the project's best supported platform.
 
 ### Installation
 
@@ -11,13 +9,14 @@ First, install the necessary software packages:
 sudo apt-get install g++ freeglut3-dev libglew-dev
 ```
 
-Then build the project:
+Then build the project (run this from the project root directory):
 ```bash
 make
 ```
 
 ### Running *mms*
 
+It's as simply as running the following (again, from the project root directory):
 ```bash
 ./bin/mms
 ```
