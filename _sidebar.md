@@ -1,10 +1,12 @@
 ### Getting Started
 
 [Introduction](Introduction)
+[Ubuntu Installation](Ubuntu Installation)
+[Windows Installation](Windows Installation)
 
 ### Features
 
-[Tile Fog](Fog)
+[Tile Fog](Tile Fog)
 
 ### Examples
 

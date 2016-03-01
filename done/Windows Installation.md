@@ -1,4 +1,4 @@
-## Windows Installation, Building, and Running Instructions
+### Windows Installation, Building, and Running Instructions
 
 #### Download freeglut and GLEW
 
