@@ -7,11 +7,17 @@ void info(const std::string& str);
 void warn(const std::string& str);
 void error(const std::string& str);
 
-// Misc functions
-double getRandom(); // Returns a random number in the interval [0.0, 1.0)
-int millis(); // # of milliseconds of sim time (adjusted based on sim speed) that have passed
-void delay(int milliseconds); // # of milliseconds of sim time (adjusted based on sim speed)
-void quit(); // Forces the simulator to quit
+// Returns a random number in the interval [0.0, 1.0)
+double getRandom();
+
+// # of milliseconds of sim time (adjusted based on sim speed) that have passed
+int millis();
+
+// # of milliseconds of sim time (adjusted based on sim speed)
+void delay(int milliseconds);
+
+// Forces the simulator to quit
+void quit();
 
 // Tile color
 void setTileColor(int x, int y, char color);
@@ -57,7 +63,8 @@ double getWheelEncoderTicksPerRevolution(const std::string& name);
 // Read the encoder for a particular wheel
 int readWheelEncoder(const std::string& name);
 
-// Reset the encoder for a particular wheel to zero, but only if the encoder type is relative
+// Reset the encoder for a particular wheel to zero, but only if the encoder
+// type is relative
 void resetWheelEncoder(const std::string& name);
 
 // Returns a value in [0.0, 1.0]
@@ -108,22 +115,48 @@ mouse algorithms that return `true` from the mouse algorithm option
 `useTileEdgeMovements()`
 
 ```c++
-// You should only call these methods at the very beginning, within the starting tile
+// You should only call these methods at the very beginning, within the
+// starting tile
+// ====================================================================
+
 void originMoveForwardToEdge();
 void originTurnLeftInPlace();
 void originTurnRightInPlace();
 
-// You should only call these methods once you've moved outside of the starting tile
-void moveForwardToEdge(); // Moves forward one tile length
-void moveForwardToEdge(int count); // Moves forward count tile lengths
-void turnLeftToEdge(); // Performs a left curve turn
-void turnRightToEdge(); // Performs a right curve turn
-void turnAroundLeftToEdge(); // Turns the mouse completely around, turns to the left
-void turnAroundRightToEdge(); // Turns the mouse completely around, turns to the right
-void diagonalLeftLeft(int count); // Traverses count tiles diagonally, starting and ending by turning left
-void diagonalLeftRight(int count); // Traverses count tiles diagonally, starting by turning left and ending by turning right
-void diagonalRightLeft(int count); // Traverses count tiles diagonally, starting by turning right and ending by turning left
-void diagonalRightRight(int count); // Traverses count tiles diagonally, starting and ending by turning right
+// You should only call these methods once outside of the starting tile
+// ====================================================================
+
+// Moves forward one tile length
+void moveForwardToEdge();
+
+// Moves forward count tile lengths
+void moveForwardToEdge(int count);
+
+// Performs a left curve turn
+void turnLeftToEdge();
+
+// Performs a right curve turn
+void turnRightToEdge();
+
+// Turns the mouse completely around, turns to the left
+void turnAroundLeftToEdge();
+
+// Turns the mouse completely around, turns to the right
+void turnAroundRightToEdge();
+
+// Traverses count tiles diagonally, starting and ending by turning left
+void diagonalLeftLeft(int count);
+
+// Traverses count tiles diagonally, starting by turning left and ending by
+// turning right
+void diagonalLeftRight(int count);
+
+// Traverses count tiles diagonally, starting by turning right and ending by
+// turning left
+void diagonalRightLeft(int count);
+
+// Traverses count tiles diagonally, starting and ending by turning right
+void diagonalRightRight(int count);
 ```
 
 ### Omniscience Functions

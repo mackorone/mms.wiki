@@ -10,7 +10,7 @@
 ### The Mouse
 
 - [Mouse Algorithm Setup](Mouse Algorithm Setup)
-- [DISCETE vs CONTINUOUS](DISCETE vs CONTINUOUS)
+- [DISCRETE vs CONTINUOUS](DISCRETE vs CONTINUOUS)
 - [The Complete Mouse API](The Complete Mouse API)
 - [Mouse Algorithm Options](Mouse Algorithm Options)
 - [DISCRETE Mode](DISCRETE Mode)
@@ -23,8 +23,8 @@
 - [Tile Fog](Tile Fog)
 - [Input Buttons](Input Buttons)
 - [Miscellaneous](Miscellaneous)
-- [Simple DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/leftWallFollow)
-- [Complex DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/rightWallFollow)
+- [Basic DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/leftWallFollow)
+- [Special DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/rightWallFollow)
 
 ### The Maze
 

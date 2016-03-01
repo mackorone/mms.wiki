@@ -32,7 +32,7 @@ born.
 ### What *mms* (Currently) Can't Do
 
 - Actually be a real-time system (it's running on top of an OS, after all)
-- Detect whether or not your algorithm uses the C++ STL (it shouldn't!)
+- Detect whether or not your algorithm uses the C++ STL (or doing other silly things)
 - Behave absolutely deterministically in `CONTINUOUS` mode
 - Run more than one mouse at once (though we're hoping to do this in the future)
 

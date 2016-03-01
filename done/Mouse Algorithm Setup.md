@@ -1,8 +1,9 @@
 There are a couple of things you need to do before you can start writing the
 logic for your Micromouse algorithm. They are as follows:
 
-1. Create a new directory for your mouse algorithm code in `src/mouse`. If
-you're on Ubuntu/Linux, you might run the following command:
+### Create a new directory for your mouse algorithm code in `src/mouse`.
+
+If you're on Ubuntu/Linux, you might run the following command:
 
 ```bash
 mkdir src/mouse/foo
@@ -11,8 +12,10 @@ mkdir src/mouse/foo
 It's a good idea to put all of your algorithm code in its own directory so that
 it doesn't get mixed up with other algorithms' code.
 
-2. Define a class that implements the `IMouseAlgorithm` interface. For example,
-here's what you could put in `src/mouse/foo/Bar.h` and `src/mouse/foo/Bar.cpp`:
+### Define a class that implements the `IMouseAlgorithm` interface.
+
+For example, here's what you could put in `src/mouse/foo/Bar.h` and
+`src/mouse/foo/Bar.cpp`:
 
 **`src/mouse/foo/Bar.h`**
 ```c++
@@ -48,7 +51,8 @@ void Bar::solve(
 }
 ```
 
-3. Add your class to the list of algorithms in `src/mouse/MouseAlgorithms.cpp`.
+### Add your class to the list of algorithms in `src/mouse/MouseAlgorithms.cpp`
+
 This effectively "registers" your new algorithm with the simulator. Here's what
 you would add to `MouseAlgorithms.cpp`, where the `...`s mean that there is
 other code there, but we're ignoring it for now:
@@ -70,8 +74,10 @@ Note that "myFooBar" is just that name that we'll use to refer to your mouse
 algorithm and is completely arbitrary. The only thing that matters is that is
 isn't a duplicate of a preexisting algorithm's name.
 
-4. Update the `mouse-algorithm` parameter in `res/parameters.xml` where, again,
-the `...`s mean that there is other code there, but we're ignoring it for now.
+### Update the `mouse-algorithm` parameter in `res/parameters.xml`
+
+Again, the `...`s mean that there is other code there, but we're ignoring it
+for now.
 
 **`res/parameters.xml`**
 ```xml
@@ -86,6 +92,8 @@ when it runs. Note that all of the parameters in `res/parameters.xml` are
 runtime parameters, which means that you can change the values and re-run the
 simulator again, without needing to compile.
 
-5. Once you've done the above four things, go ahead and build (e.g., `make` on
+### Build and Run
+
+Once you've done the above four things, go ahead and build (e.g., `make` on
 Linux) the project and run it. If everything worked successfully, you should
 see a mouse robot that just sits in place and does nothing.
