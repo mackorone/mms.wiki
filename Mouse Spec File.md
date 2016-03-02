@@ -24,8 +24,8 @@ algorithm, you should definitely override the `wheelSpeedFraction` option (see
 ### Compatibility
 
 Mouse configurations work best when they satisfy the following two properties:
-1. It can rotate in place
-2. It can move forward in a straight line.
+- It can rotate in place
+- It can move forward in a straight line.
 
 Basically, mice work best when they have both rotational and planar symmetry. 
 
