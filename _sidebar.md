@@ -18,10 +18,10 @@
 - [CONTINUOUS Mode](CONTINUOUS Mode)
 - [Logging](Logging)
 - [Tile Walls](Tile Walls)
-- [Tile Distance](Tile Distance)
 - [Tile Color](Tile Color)
 - [Tile Text](Tile Text)
 - [Tile Fog](Tile Fog)
+- [Tile Distance](Tile Distance)
 - [Input Buttons](Input Buttons)
 - [Miscellaneous](Miscellaneous)
 - [Basic DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/leftWallFollow)
@@ -30,6 +30,7 @@
 ### The Maze
 
 - [The `.maz`Format](The .maz format)
+- [Official Mazes](Official Mazes)
 - [The Complete Maze API](The Complete Maze API)
 - [Example Maze Algorithm](https://github.com/mackorone/mms/tree/master/src/maze/randomize)
 

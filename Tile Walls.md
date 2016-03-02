@@ -19,7 +19,7 @@ void undeclareWall(int x, int y, char direction);
 ```
 
 The best way to use wall declarations effectively is to couple them together
-with the logic that updates the algorithms internal representation of the maze.
+with the logic that updates the algorithm's internal representation of the maze.
 That is, in order for a mouse to find the center of the maze, it needs to keep
 track of the walls. Most people store this information in an array or vector.
 As the mouse explores the maze, it updates the information in the array/vector.
@@ -33,7 +33,7 @@ internal representation of the maze.
 For example:
 
 ```c++
-// Suppose we have a 2D array of char (byte)
+// Suppose we have a 2D array of myTileStruct objects (which store wall info)
 myTileStruct maze[16][16];
 
 // Don't do this everywhere in the codebase - it's too difficult to remember to
