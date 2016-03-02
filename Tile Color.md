@@ -20,21 +20,21 @@ The available colors are defined in `src/sim/Color.h`. They are as follows:
 
 | char | Color       |
 |------|-------------|
-| 'k'  | BLACK       | 
-| 'b'  | BLUE        | 
-| 'a'  | GRAY        | 
-| 'c'  | CYAN        | 
-| 'g'  | GREEN       | 
-| 'o'  | ORANGE      | 
-| 'r'  | RED         | 
-| 'w'  | WHITE       | 
-| 'y'  | YELLOW      | 
-| 'B'  | DARK_BLUE   | 
-| 'C'  | DARK_CYAN   | 
-| 'A'  | DARK_GRAY   | 
-| 'G'  | DARK_GREEN  | 
-| 'R'  | DARK_RED    | 
-| 'Y'  | DARK_YELLOW | 
+|  k   | BLACK       | 
+|  b   | BLUE        | 
+|  a   | GRAY        | 
+|  c   | CYAN        | 
+|  g   | GREEN       | 
+|  o   | ORANGE      | 
+|  r   | RED         | 
+|  w   | WHITE       | 
+|  y   | YELLOW      | 
+|  B   | DARK_BLUE   | 
+|  C   | DARK_CYAN   | 
+|  A   | DARK_GRAY   | 
+|  G   | DARK_GREEN  | 
+|  R   | DARK_RED    | 
+|  Y   | DARK_YELLOW | 
 
 ### Example
 

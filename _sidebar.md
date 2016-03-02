@@ -23,7 +23,6 @@
 - [Tile Fog](Tile Fog)
 - [Tile Distance](Tile Distance)
 - [Input Buttons](Input Buttons)
-- [Miscellaneous](Miscellaneous)
 - [Basic DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/leftWallFollow)
 - [Special DISCRETE Example](https://github.com/mackorone/mms/tree/master/src/mouse/rightWallFollow)
 
