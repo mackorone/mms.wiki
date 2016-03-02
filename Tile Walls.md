@@ -1,7 +1,7 @@
 Tile walls are a mechanism for conveying the wall information of the mouse
 algorithm. It's a way of visually displaying exactly where the mouse thinks
 walls are, and where it thinks they are not. This is extremely valuable
-information for the user/programmer to have, and it much more intutive than
+information for the user/programmer to have, and it much more intuitive than
 trying to print/display the wall information textually.
 
 Tile walls are "declared" by the algorithm. That is, the algorithm is
@@ -69,4 +69,4 @@ A good example of an algorithm that does this is `MackAlgo`. Check out
 Walls truth may be on or off by default, based on the simulator
 [Parameters](Parameters). As mentioned in [Keys](Keys), you can toggle between
 seeing the wall truth and the algorithm's internal representation of the maze
-by pretting "t" while the simulation is running.
+by pressing "t" while the simulation is running.
