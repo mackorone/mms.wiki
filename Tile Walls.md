@@ -74,7 +74,7 @@ by pressing "t" while the simulation is running.
 ### `declareWallsOnRead()`
 
 Just in case you may have missed it, there's a [Mouse Algorithm Option](Mouse
-Algorithm Option) that allows walls to be declared automatically whenever their
+Algorithm Options) that allows walls to be declared automatically whenever their
 existence is queried. That is, if you return `true` from `declareWallsOnRead()`,
 then whenever you call any of the `DISCRETE` API methods `wallFront()`,
 `wallLeft()`, or `wallRight()`, the wall that you inspected will automatically
