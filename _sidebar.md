@@ -13,6 +13,7 @@
 - [DISCRETE vs CONTINUOUS](DISCRETE vs CONTINUOUS)
 - [The Complete Mouse API](The Complete Mouse API)
 - [Mouse Algorithm Options](Mouse Algorithm Options)
+- [Mouse Spec File](Mouse Spec File)
 - [DISCRETE Mode](DISCRETE Mode)
 - [CONTINUOUS Mode](CONTINUOUS Mode)
 - [Logging](Logging)
