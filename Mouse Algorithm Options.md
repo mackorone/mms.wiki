@@ -7,6 +7,7 @@ your algorithm's `.h` and `.cpp` file looked like to following, respectively:
 
 ```c++
 // LeftWallFollow.h
+
 #pragma once
 
 #include "../IMouseAlgorithm.h"
@@ -28,7 +29,8 @@ private:
 ```
 
 ```c++
-// Foo.cpp
+// LeftWallFollow.cpp
+
 #include "LeftWallFollow.h"
 
 namespace leftWallFollow {
@@ -59,6 +61,7 @@ override that method in `LeftWallFollow`, like:
 
 ```c++
 // LeftWallFollow.h
+
 #pragma once
 
 #include "../IMouseAlgorithm.h"
@@ -81,7 +84,8 @@ private:
 ```
 
 ```c++
-// Foo.cpp
+// LeftWallFollow.cpp
+
 #include "LeftWallFollow.h"
 
 namespace leftWallFollow {
@@ -157,7 +161,7 @@ give the algorithm access to information it wouldn't normally have, including
 ###### `virtual bool automaticallyClearFog() const;`
 
 Whether or not the simulator should automatically clear tile fog when the mouse
-enters a new tile.
+enters a new tile. See [Tile Fog](Tile Fog) for more information.
 
 ###### `virtual bool declareBothWallHalves() const;`
 
@@ -173,16 +177,16 @@ Walls) for more information.
 ###### `virtual bool setTileTextWhenDistanceDeclared() const;`
 
 Whether or not the tile text should be set to the declared distance, if and
-when a tile distance is declared. See [Tile Distance](Tile Distance) for more
-information.
+when a tile distance is declared. See [Tile Text](Tile Text) and [Tile
+Distance](Tile Distance) for more information.
 
 ###### `virtual bool setTileBaseColorWhenDistanceDeclaredCorrectly() const;`
 
 Whether or not the tile base color should be set to something other than the
 default tile base color, if and when the distance is declared correctly. This
 option is used to give visual feedback about when the tile distances are known
-to the mouse algorithm. For more information, see [Tile Distance](Tile
-Distance).
+to the mouse algorithm. For more information, see [Tile Color](Tile Color) and
+[Tile Distance](Tile Distance).
 
 ###### `virtual int tileTextNumberOfRows() const;`
 

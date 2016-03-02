@@ -70,3 +70,17 @@ Walls truth may be on or off by default, based on the simulator
 [Parameters](Parameters). As mentioned in [Keys](Keys), you can toggle between
 seeing the wall truth and the algorithm's internal representation of the maze
 by pressing "t" while the simulation is running.
+
+### `declareWallsOnRead()`
+
+Just in case you may have missed it, there's a [Mouse Algorithm Option](Mouse
+Algorithm Option) that allows walls to be declared automatically whenever their
+existence is queried. That is, if you return `true` from `declareWallsOnRead()`,
+then whenever you call any of the `DISCRETE` API methods `wallFront()`,
+`wallLeft()`, or `wallRight()`, the wall that you inspected will automatically
+be declared. The use case for this is something like a wall-following robot,
+where the wall declarations are used to convey information about where the
+robot has been, and not necessarily the internal representation of the maze. In
+general, it's best to declare the walls manually so that you can have more
+confidence that the walls displayed correlate to the internal representation of
+the maze.
