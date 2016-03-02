@@ -1,10 +1,9 @@
-There are a few algorithm-specific options that are available to mouse
-algorithms. They are implemented as virtual methods in the `IMouseAlgorithm`
-class. That is, the default options are defined in
-`src/mouse/IMouseAlgorithm.cpp`. If you wish to use values other than the
-defaults, should override the virtual methods in you algorithm (which should
-inherit from IMouseAlgorithm). For instance, suppose your algorithm's `.h` and
-`.cpp` file looked like to following, respectively:
+There are a few options that are available to mouse algorithms. They are
+implemented as virtual methods in the `IMouseAlgorithm` class. That is, the
+default options are defined in `src/mouse/IMouseAlgorithm.cpp`. If you wish to
+use values other than the defaults, should override the virtual methods in you
+algorithm (which should inherit from IMouseAlgorithm). For instance, suppose
+your algorithm's `.h` and `.cpp` file looked like to following, respectively:
 
 ```c++
 // LeftWallFollow.h
@@ -117,9 +116,9 @@ implemented as const methods. If you forget to put `const` after the method
 name, the option you specified won't have any effect.
 
 Right now, all of the algorithm options are only read once, at the beginning of
-the simulator. This means that you can't do fancy things like change the values
+the simulation. This means that you can't do fancy things like change the values
 of the functions depending on the state of your algorithm. A good rule of thumb
-is to just return constants from these "algorithm option" functions.
+is to just return constants from these algorithm option functions.
 
 Here are all of the options available to mouse algorithms:
 
