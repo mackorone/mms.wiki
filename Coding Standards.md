@@ -3,8 +3,8 @@ I was coding the simulator.
 
 #### Line Length
 
-Lines should not exceed 100 characters in length. Lines longer than 100
-characters should be broken up into two lines.
+In general, lines should not exceed 100 characters in length. Lines longer than
+100 characters should be broken up into two lines.
 
 #### Constants
 
@@ -46,15 +46,18 @@ void foo(int one, int two, std::string three) {
 ```
 
 Long parameter/argument lists should be broken into multiple lines. The first
-part of the second line should align with the first part of the first line.
+part of the second line should be indented four spaces in header files, eight
+in `.cpp` files.
 
 ```c++
-void foo(int one, int two, std::string three, std::string four, long five, bool six,
-         long long seven, std::string eight) {
-}
+// .h file
+void foo(int one, int two, std::string three, std::string four, long five,
+    bool six, long long seven, std::string eight);
 
-std::cout << "Here is a really long sentence - a run on if you will, and one that you really "
-          << "shouldn't write in an English class for sure." << std::endl;
+// .cpp file
+void Bar::foo(int one, int two, std::string three, std::string four, long five,
+        bool six, long long seven, std::string eight) {
+}
 ```
 
 #### Namespaces
@@ -227,7 +230,7 @@ SimUtilities::quit();
 
 When continuing a string onto the next line, use the following format:
 
-```c+++
+```c++
 L()->warn(
     "This is a really long log statement, and I think that I'm going"
     " to put an interger here: %v. And here: %v. And maybe also here:"
@@ -242,8 +245,6 @@ L()->warn(
 If you have a lot of values to substitute in, consider putting each on their
 own line. Note that the string continuation begins with a space. Also note that
 the closing parenthesis appears on the same line as the last argument.
-
-Note that we 
 
 #### Gotchas
 
