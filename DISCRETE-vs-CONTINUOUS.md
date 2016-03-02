@@ -6,7 +6,7 @@ type, and why you might choose one mode of operation over the other:
 - Used for writing high-level maze-solving code, without having to worry about
   not crashing into walls
 - Provides an API that allows the user to control the mouse's movement in
-  discrete chucks, such as moving forward one tile, or turning to the right by
+  discrete chunks, such as moving forward one tile, or turning to the right by
   ninty degrees
 - Provides an API for reading wall values based on current position and current
   rotation
