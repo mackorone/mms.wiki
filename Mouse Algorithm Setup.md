@@ -97,3 +97,31 @@ simulator again, without needing to compile.
 Once you've done the above four things, go ahead and build (e.g., `make` on
 Linux) the project and run it. If everything worked successfully, you should
 see a mouse robot that just sits in place and does nothing.
+
+### `Solve` Method Arguments
+
+As you may have noticed, there are five different arguments to the `solve()`
+method shown above. They are as follows:
+
+###### `int mazeWidth`
+
+The width of the maze, in tiles
+
+###### `int mazeHeight`
+
+The height of the maze, in tiles
+
+###### `bool isOfficialMaze`
+
+Whether or not the maze is an official maze. For more information about
+official mazes, check out [Official Mazes](Official Mazes).
+
+###### `char initialDirection`
+
+The initial direction of the mouse. Either `n`, `e`, `s`, or `w`, for north,
+east, south, and west, respectively.
+
+###### `sim::MouseInterface* mouse`
+
+The interface object though while you control the Micromouse. See [The Complete
+Mouse API](The Complete Mouse API) for more information.
