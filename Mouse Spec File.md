@@ -130,7 +130,7 @@ The wheels of the robot. Each wheel consists of seven mandatory pieces of inform
 - Encode type of the wheel, only used by `CONTINUOUS` algorithms, can be `ABSOLUTE` or `RELATIVE`
 - Encoder ticks per revolution, i.e., the resolution of the encoder
 
-For more information about encoders, see [Encoders](Encoders).
+For more information about encoders, see [CONTINUOUS Mode](CONTINUOUS Mode).
 
 Example: 
 
@@ -159,6 +159,8 @@ The sensors of the robot. Each sensor consists of six mandatory pieces of inform
 - Half width of the sensor's view, i.e., how wide the sensor can see to the left and right, in degrees
 - Position of the sensor relative to the other components, in meters
 - Direction that the sensor is facing, where 0 degrees is east and 90 degrees is north, etc.
+
+For more information about sensors, see [CONTINUOUS Mode](CONTINUOUS Mode).
 
 Example:
 
