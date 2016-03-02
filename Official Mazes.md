@@ -25,15 +25,13 @@ properties of official mazes (as listed below). If a valid but not official
 maze is provided via a maze file or a maze generation algorithm, the simulator
 will simply print a warning and simulate as normal.
 
-isOfficialMaze arg
-
 ### Official, And Therefore Valid, Mazes
 
 Official mazes have all of the properties of valid mazes, and the following:
 
 - No inaccessible locations
 - Exactly three starting walls
-- Only one entrace to the center
+- Only one entrance to the center
 - Has a hollow center, i.e., the center peg has no walls attached to it
 - Has walls attached to every peg except the center peg
 - Is unsolvable by a wall-following robot
