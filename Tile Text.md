@@ -27,11 +27,12 @@ Only certain characters can be used in tile text. They are as follows:
 | ` | a | b | c | d | e | f | g | h | i | j | k |  l   | m | n | o |
 | p | q | r | s | t | u | v | w | x | y | z | { |&#124;| } | ~ |   |
 
-
+Note that the first row in the table above is just the title of the table. Also
+note that the space character, a valid character to use in tile text, is both
+the first and last character in the table (I had one extra slot in the table).
 
 Any invalid characters, such as a newline or tab, will be replaced with
-
-
+`default-tile-text-character`, as described in [Parameters](Parameters)
 
 
 TODO:
