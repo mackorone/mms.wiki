@@ -48,11 +48,14 @@ the text is visible by default, i.e., at the start of the program.
 The `tile-text-alignment` [parameter](Parameters), controls the alignment of
 the tile text. The nine possible alignment values are:
 
-`UPPER_LEFT`, `UPPER_CENTER`, `UPPER_RIGHT`
-`CENTER_LEFT`, `CENTER_CENTER`, `CENTER_RIGHT`
-`LOWER_LEFT`, `LOWER_CENTER`, `LOWER_RIGHT`
+| POSSIBLE    | ALIGNMENT     | VALUES       |
+|-------------|---------------|--------------|
+|`UPPER_LEFT` |`UPPER_CENTER` |`UPPER_RIGHT` |
+|`CENTER_LEFT`|`CENTER_CENTER`|`CENTER_RIGHT`|
+|`LOWER_LEFT` |`LOWER_CENTER` |`LOWER_RIGHT` |
 
-The default value is `CENTER_CENTER`. And just for the record, this is arguably
+Note that the first row of the table is just the table title. Also note that
+the default value is `CENTER_CENTER`. And just for the record, this is arguably
 the most useless feature of *mms*.
 
 ### Tile Rows and Columns
