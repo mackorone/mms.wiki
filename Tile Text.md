@@ -18,7 +18,7 @@ void clearAllTileText();
 
 Only certain characters can be used in tile text. They are as follows:
 
-|   |   |   |   |   |   |   |   |   |   |   |   |      |   |   |   |
+| A | V | A | I | L | A | B | L | E |   | C | H |  A   | R | S | : |
 |---|---|---|---|---|---|---|---|---|---|---|---|------|---|---|---|
 |   | ! | " | # | $ | % | & | ' | ( | ) | * | + |  ,   | - | . | / |
 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | : | ; |  <   | = | > | ? |
