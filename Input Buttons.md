@@ -37,8 +37,9 @@ while (true) {
         // button back to the "ready" state
         mouse->acknowledgeInputButtonPressed(0);
 
-        // Additionally, take some special, algorithm-specific action
-        doSomethingSpecial();
+        // Additionally, take some special, algorithm-specific action, like
+        // sending the mouse to the beginning of the maze to simulate a reset
+        mouse->resetPosition();
     }
 }
 ```
