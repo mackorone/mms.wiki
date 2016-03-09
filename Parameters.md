@@ -34,14 +34,23 @@ The default width of the simulator window, in pixels
 ###### `default-window-height`
 The default height of the simulator window, in pixels
 
-###### `default-header-height`
-The default height of the header, in pixels
-
 ###### `default-layout-type`
 The default layout type, can be `BOTH`, `FULL`, or `ZOOMED`
 
 ###### `window-border-width`
 The width of the border between components in the simulator window
+
+###### `header-text-font`
+The font to use for header text, relative to `res/fonts`
+
+###### `header-text-height`
+The height of the header text, in units a little bit larger than pixels
+
+###### `header-row-spacing`
+The number of pixels between rows of header text
+
+###### `header-column-spacing`
+The number of pixels between columns of header text
 
 ###### `min-zoomed-map-scale`
 The minimum scale of the zoomed map, i.e., max amount you can zoom out
