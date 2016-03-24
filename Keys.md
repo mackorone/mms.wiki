@@ -1,8 +1,8 @@
 While the simulator is running, different keys may be pressed to control
 different bits of functionality.  All of the logic for handling key-press
-events is located in the `sim::Driver::keyPressed()` method. Below is a summary
+events is located in the `sim::View::keyPressed()` method. Below is a summary
 of the keys and their effect. We'll do our best to update this list whenever
-the `sim::Driver::keyPressed()` method changes, but if there seems to be a
+the `sim::View::keyPressed()` method changes, but if there seems to be a
 mismatch, feel free to update (or request updates to) this page.
 
 | Key   | Effect                                     | Restrictions               |
