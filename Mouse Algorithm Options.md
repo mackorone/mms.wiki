@@ -119,14 +119,17 @@ One important thing to remember is that all of the mouse algorithm options are
 implemented as const methods. If you forget to put `const` after the method
 name, the option you specified won't have any effect.
 
-Right now, all of the algorithm options are only read once, at the beginning of
-the simulation. This means that you can't do fancy things like change the values
-of the functions depending on the state of your algorithm. A good rule of thumb
-is to just return constants from these algorithm option functions.
+Right now, the algorithm options are evaluated at either the start of the
+simulator, or throughout the simulation. That is, the initialization options
+are all evaluated only once, and changing the return value of those functions
+won't do anything. However, the runtime options are evaluated continuously,
+which means that you can do fancy things like change the return values of the
+functions depending on the state of your algorithm. See the `LeftWallFollow`
+algorithm for an example of how to change the value of these options at runtime.
 
 Here are all of the options available to mouse algorithms:
 
-### Initialization options
+### Initialization options (evaluated once)
 
 ###### `virtual std::string mouseFile() const;`
 
@@ -149,7 +152,19 @@ The direction that the mouse should be facing at the start of executing. Can be 
 - `OPENING` - facing either north or east, whichever is the opening, if one exists
 - `WALL` - facing either north or east, whichever is the wall, if one exists
 
-### Runtime options for both interface types
+###### `virtual int tileTextNumberOfRows() const;`
+
+The number of rows of text per tile. It's a good idea to keep this as small as
+possible, since it's expensive to draw lots of characters on every tile. See
+[Tile Text](Tile Text) for more information.
+
+###### `virtual int tileTextNumberOfCols() const;`
+
+The number of columns of text per tile. It's a good idea to keep this as small
+as possible, since it's expensive to draw lots of characters on every tile. See
+[Tile Text](Tile Text) for more information.
+
+### Runtime options for both interface types (evaluated continuously)
 
 ###### `virtual bool allowOmniscience() const;`
 
@@ -188,19 +203,7 @@ option is used to give visual feedback about when the tile distances are known
 to the mouse algorithm. For more information, see [Tile Color](Tile Color) and
 [Tile Distance](Tile Distance).
 
-###### `virtual int tileTextNumberOfRows() const;`
-
-The number of rows of text per tile. It's a good idea to keep this as small as
-possible, since it's expensive to draw lots of characters on every tile. See
-[Tile Text](Tile Text) for more information.
-
-###### `virtual int tileTextNumberOfCols() const;`
-
-The number of columns of text per tile. It's a good idea to keep this as small
-as possible, since it's expensive to draw lots of characters on every tile. See
-[Tile Text](Tile Text) for more information.
-
-### Runtime options only applicable to the DISCRETE interface
+### Runtime options, DISCRETE interface only (evaluated continuously)
 
 ###### `virtual bool declareWallOnRead() const;`
 Whether or not the walls of the maze should be declared whenever the algorithm
