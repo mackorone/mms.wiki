@@ -19,6 +19,7 @@ mismatch, feel free to update (or request updates to) this page.
 | g     | Toggle tile fo(g) visibility               | None                       |
 | x     | Toggle tile te(x)t visibility              | None                       |
 | d     | Toggle tile (d)istance visibility          | None                       |
+| h     | Toggle (h)eader visibility                 | None                       |
 | w     | Toggle (w)ireframe mode                    | None                       |
 | q     | (Q)uit the simulation                      | None                       |
 | [0-9] | Sets the `wasPressed` flag for that number | None                       |
