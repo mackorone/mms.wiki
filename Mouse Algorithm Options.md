@@ -120,16 +120,16 @@ implemented as const methods. If you forget to put `const` after the method
 name, the option you specified won't have any effect.
 
 Right now, the algorithm options are evaluated at either the start of the
-simulator, or throughout the simulation. That is, the initialization options
-are all evaluated only once, and changing the return value of those functions
-won't do anything. However, the runtime options are evaluated continuously,
-which means that you can do fancy things like change the return values of the
-functions depending on the state of your algorithm. See the `LeftWallFollow`
-algorithm for an example of how to change the value of these options at runtime.
+simulator, or throughout the simulation. That is, the static options are all
+evaluated only once, and changing the return value of those functions won't do
+anything. However, the dynamic options are evaluated continuously, which means
+that you can do fancy things like change the return values of the functions
+depending on the state of your algorithm. See the `LeftWallFollow` algorithm
+for an example of how to change the value of these options at runtime.
 
 Here are all of the options available to mouse algorithms:
 
-### Initialization options (evaluated once)
+### Static options for both interfaces
 
 ###### `virtual std::string mouseFile() const;`
 
@@ -164,7 +164,7 @@ The number of columns of text per tile. It's a good idea to keep this as small
 as possible, since it's expensive to draw lots of characters on every tile. See
 [Tile Text](Tile Text) for more information.
 
-### Runtime options for both interface types (evaluated continuously)
+### Dynamic options for both interface types
 
 ###### `virtual bool allowOmniscience() const;`
 
@@ -203,7 +203,17 @@ option is used to give visual feedback about when the tile distances are known
 to the mouse algorithm. For more information, see [Tile Color](Tile Color) and
 [Tile Distance](Tile Distance).
 
-### Runtime options, DISCRETE interface only (evaluated continuously)
+### Static options for the DISCRETE interface
+
+###### `virtual double wheelSpeedFraction() const;`
+The fraction of the maximum wheel speed that should be used for movement in
+`DISCRETE` mode. For most mice, this can just be `1`. However, some mice, like
+`megaMouse.xml`, have very high maximum speeds, that aren't suitable for
+regular maze traversal. You can use this method to specify the fraction of the
+maximum wheel speed that should be used. See [Mouse Spec File](Mouse Spec File)
+for more information.
+
+### Dynamic options for the DISCRETE interface
 
 ###### `virtual bool declareWallOnRead() const;`
 Whether or not the walls of the maze should be declared whenever the algorithm
@@ -221,11 +231,3 @@ opposed to tile centers. If `true`, you must use only the special `DISCRETE`
 methods that are outlined in [The Complete Mouse API](The Complete Mouse API).
 If `false`, you must use only the basic `DISCRETE` methods outlined in the same
 document.
-
-###### `virtual double wheelSpeedFraction() const;`
-The fraction of the maximum wheel speed that should be used for movement in
-`DISCRETE` mode. For most mice, this can just be `1`. However, some mice, like
-`megaMouse.xml`, have very high maximum speeds, that aren't suitable for
-regular maze traversal. You can use this method to specify the fraction of the
-maximum wheel speed that should be used. See [Mouse Spec File](Mouse Spec File)
-for more information.
