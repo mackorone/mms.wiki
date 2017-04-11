@@ -1,5 +1,7 @@
 ### Functions that will work with any mouse
 
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 ```c++
 // Logging functions
 void debug(const std::string& str);

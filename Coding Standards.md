@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 This is an incomplete list of some coding standards that I tried to follow when
 I was coding the simulator.
 

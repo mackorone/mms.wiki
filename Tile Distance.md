@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 Tile distance is a feature that makes it easier for flood-fill like algorithms
 to use [Tile Color](Tile Color) and [Tile Text](Tile Text) in intuitive ways.
 It serves three primary purposes:

@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 There are three types of mazes that the simulator deals with:
 
 - Invalid and not official

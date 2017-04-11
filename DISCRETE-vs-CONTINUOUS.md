@@ -1,5 +1,5 @@
 There are two different types of mouse algorithms that you can write using
-*mms*: `DISCRETE` and `CONTINUOUS`. Here's a brief outline of each algorithm
+mms: `DISCRETE` and `CONTINUOUS`. Here's a brief outline of each algorithm
 type, and why you might choose one mode of operation over the other:
 
 ### `DISCRETE`

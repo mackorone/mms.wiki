@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 Tile color is a mechanism for conveying arbitrary algorithm information to the
 user or programmer. Here's the API for setting tile color:
 

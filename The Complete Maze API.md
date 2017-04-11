@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 The maze API is very simple - only one function is provided to set wall values.
 Note that you have to be careful to always set both sides of a wall to the same
 value, otherwise the maze will fail validation. 

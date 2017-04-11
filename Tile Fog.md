@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 Tile fog is a mechanism for determining exactly where the mouse has and hasn't
 been. It's implemented as a partially transparent polygon that's overlayed over
 each tile.

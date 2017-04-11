@@ -12,10 +12,10 @@ if it was more than a week before the competition, you could safely assume our
 robot wasn't built yet. This proved to be problematic for the programmers on
 the project. They weren't able to start writing code until it was way too late
 (i.e., the night before the competition). In an attempt to solve the problem of
-not being able to write and test code before the robot was built, *mms* was
+not being able to write and test code before the robot was built, mms was
 born.
 
-### What *mms* Can Do
+### What mms Can Do
 
 - Enable you to write Micromouse code without a working Micromouse
 - Allow you to visualize how your Micromouse would behave in a real maze
@@ -29,7 +29,7 @@ born.
 - Work (mostly) well with default values and default configuration
 - Probably a ton of other things that I'm forgetting...
 
-### What *mms* (Currently) Can't Do
+### What mms (Currently) Can't Do
 
 - Actually be a real-time system (it's running on top of an OS, after all)
 - Detect whether or not your algorithm uses the C++ STL (or doing other silly things)
@@ -38,6 +38,6 @@ born.
 
 ### Some Concluding Introductory Thoughts
 
-*mms* is a tool for you to use. It's not an end in and of itself. It's only a
-means to end. The end is a working, and hopefully winning, Micromouse. Use *mms*
+mms is a tool for you to use. It's not an end in and of itself. It's only a
+means to end. The end is a working, and hopefully winning, Micromouse. Use mms
 in whatever way best helps you achieve that goal.

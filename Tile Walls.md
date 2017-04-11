@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 Tile walls are a mechanism for conveying the wall information of the mouse
 algorithm. It's a way of visually displaying exactly where the mouse thinks
 walls are, and where it thinks they are not. This is extremely valuable

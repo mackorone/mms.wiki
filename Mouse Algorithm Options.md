@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 There are a few options that are available to mouse algorithms. They are
 implemented as virtual methods in the `IMouseAlgorithm` class. That is, the
 default options are defined in `src/mouse/IMouseAlgorithm.cpp`. If you wish to

@@ -1,3 +1,5 @@
+NOTE: THIS PAGE NEEDS TO BE UPDATED (AS OF 04/11/17)
+
 Input buttons are a mechanism for communicating with the mouse algorithm while
 it's executing. They can be used to simulate pressing a button on the actual
 robot (after a crash, for instance).
