@@ -13,6 +13,8 @@
 - [Tile Walls](Tile%5C%20Walls)
 - [Tile Walls](https://github.com/mackorone/mms/wiki/Tile%5C%20Walls)
 - [Tile Walls](https://github.com/mackorone/mms/wiki/Tile%5C%20Walls.md)
+- [Tile Walls](https://github.com/mackorone/mms/wiki/Tile Walls)
+- [Tile Walls](https://github.com/mackorone/mms/wiki/Tile Walls.md)
 - [Tile Color](Tile\ Color.md)
 - [Tile Text](Tile\ Text.md)
 - [Tile Fog](Tile\ Fog.md)
