@@ -1,9 +1,9 @@
 ### Getting Started
 
-- [Home](Home)
+- [Home](Home.md)
 - [Introduction](Introduction)
-- [Ubuntu Installation](Ubuntu Installation)
-- [Windows Installation](Windows Installation)
+- [Ubuntu Installation](Ubuntu\ Installation)
+- [Windows Installation](Windows\ Installation)
 - [Parameters](Parameters)
 - [Keys](Keys)
 
