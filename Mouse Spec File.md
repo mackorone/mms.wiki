@@ -351,4 +351,4 @@ Example:
 
 Here's a picture of the mouse that is specified by the above, i.e., `megaMouse.xml`:
 
-![](https://github.com/mackorone/mms/wiki/imgs/megaMouse.png)
+![](https://github.com/mackorone/mms/wiki/images/megaMouse.png)

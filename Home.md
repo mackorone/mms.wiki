@@ -1,4 +1,4 @@
-![](https://github.com/mackorone/mms/wiki/imgs/mms.png)
+![](https://github.com/mackorone/mms/wiki/images/mms.png)
 
 #### *mms* wiki
 

@@ -29,28 +29,13 @@ advanced users can tweak the system however they see fit.
 ### Graphical parameters
 
 ###### `default-window-width`
-The default width of the simulator window, in pixels
+The default width (if not too small) of the simulator window, in pixels
 
 ###### `default-window-height`
-The default height of the simulator window, in pixels
+The default height (if not too small) of the simulator window, in pixels
 
 ###### `default-layout-type`
-The default layout type, can be `BOTH`, `FULL`, or `ZOOMED`
-
-###### `window-border-width`
-The width of the border between components in the simulator window
-
-###### `header-text-font`
-The font to use for header text, relative to `res/fonts`
-
-###### `header-text-height`
-The height of the header text, in units a little bit larger than pixels
-
-###### `header-row-spacing`
-The number of pixels between rows of header text
-
-###### `header-column-spacing`
-The number of pixels between columns of header text
+The default layout type, can be `FULL` or `ZOOMED`
 
 ###### `min-zoomed-map-scale`
 The minimum scale of the zoomed map, i.e., max amount you can zoom out
@@ -63,12 +48,6 @@ The default scale of the zoomed map
 
 ###### `default-rotate-zoomed-map`
 Whether or not to rotate the zoomed map when the mouse rotates
-
-###### `frame-rate`
-The frame rate for the simulator graphics in frames per second
-
-###### `print-late-frames`
-Whether or not to print out warnings when frames are late to be displayed
 
 ###### `tile-base-color`
 The color of the tile base

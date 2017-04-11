@@ -120,7 +120,7 @@ image (few people have a good reason do this), you need to do a few things:
 
 - Download some monospaced font `.ttf`
 - Use the `util/ttf2png.py` script to generate a `.png` image for that font
-- Move the `.png` image to the `res/imgs/` directory.
+- Move the `.png` image to the `res/images/` directory.
 - Change the `tile-text-font-image` parameter to be the name of the `.png` file
 
 To test the new font to see if it looks good, you can use the `FontTest`
