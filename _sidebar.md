@@ -1,30 +1,30 @@
 ### Getting Started
 
 - [Home](Home.md)
-- [Introduction](Introduction)
+- [Introduction](Introduction.md)
 
 ### The Mouse
 
-- [Mouse Algorithm Setup](Mouse\ Algorithm\ Setup)
-- [DISCRETE vs CONTINUOUS](DISCRETE\ vs\ CONTINUOUS)
-- [The Complete Mouse API](The\ Complete\ Mouse\ API)
-- [Mouse Algorithm Options](Mouse\ Algorithm\ Options)
-- [Mouse Spec File](Mouse\ Spec\ File)
-- [Tile Walls](Tile\ Walls)
-- [Tile Color](Tile\ Color)
-- [Tile Text](Tile\ Text)
-- [Tile Fog](Tile\ Fog)
-- [Tile Distance](Tile\ Distance)
-- [Input Buttons](Input\ Buttons)
+- [Mouse Algorithm Setup](Mouse\ Algorithm\ Setup.md)
+- [DISCRETE vs CONTINUOUS](DISCRETE\ vs\ CONTINUOUS.md)
+- [The Complete Mouse API](The\ Complete\ Mouse\ API.md)
+- [Mouse Algorithm Options](Mouse\ Algorithm\ Options.md)
+- [Mouse Spec File](Mouse\ Spec\ File.md)
+- [Tile Walls](Tile\ Walls.md)
+- [Tile Color](Tile\ Color.md)
+- [Tile Text](Tile\ Text.md)
+- [Tile Fog](Tile\ Fog.md)
+- [Tile Distance](Tile\ Distance.md)
+- [Input Buttons](Input\ Buttons.md)
 
 ### The Maze
 
-- [The `.maz`Format](The\ .maz\ format)
-- [Official Mazes](Official\ Mazes)
-- [The Complete Maze API](The\ Complete\ Maze\ API)
+- [The `.maz`Format](The\ .maz\ Format.md)
+- [Official Mazes](Official\ Mazes.md)
+- [The Complete Maze API](The\ Complete\ Maze\ API.md)
 
 ### Tips, Tricks, and Conventions
 
-- [Mouse Algorithm Tips](Mouse\ Algorithm\ Tips)
-- [Coding Standards](Coding\ Standards)
-- [Assumptions](Assumptions)
+- [Mouse Algorithm Tips](Mouse\ Algorithm\ Tips.md)
+- [Coding Standards](Coding\ Standards.md)
+- [Assumptions](Assumptions.md)
